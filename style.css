@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body.dashboard{
+  display:flex;
+  height:100vh;
+  background:#e3f2fd; /* light blue-white background */
+}
+
+/* Sidebar */
+.sidebar{
+  width:280px;
+  background:#0d47a1;  /* dark blue */
+  color:#fff;
+  padding:25px;
+  overflow-y:auto;
+}
+.sidebar h2{
+  font-size:1.4rem;
+  margin-bottom:15px;
+}
+.sidebar ul{list-style:none;}
+.sidebar li{
+  margin:10px 0;
+  padding:8px 10px;
+  background:rgba(255,255,255,0.1);
+  border-radius:6px;
+}
+.sidebar li:hover{background:rgba(255,255,255,0.2);}
+
+/* Main content */
+.main{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:#0d47a1;
+}
+.main h1{font-size:2rem;margin-bottom:10px;}
+.buttons{
+  display:flex;
+  gap:20px;
+  margin-top:25px;
+}
+.btn{
+  text-decoration:none;
+  background:#0d47a1;
+  color:#fff;
+  padding:12px 25px;
+  border-radius:8px;
+  font-weight:600;
+  transition:0.3s;
+}
+.btn:hover{background:#1565c0;transform:scale(1.05);}
+
+/* Simple centered pages */
+body.simple{
+  background:linear-gradient(180deg,#bbdefb,#e3f2fd);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  text-align:center;
+  color:#0d47a1;
+}
+
+.center-box{
+  background:#fff;
+  padding:40px 50px;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+  width:350px;
+}
+.center-box input, .center-box button{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+.center-box button{
+  background:#0d47a1;
+  color:#fff;
+  border:none;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+.center-box button:hover{background:#1565c0;}
+.back-link{
+  display:inline-block;
+  margin-top:15px;
+  color:#1565c0;
+  text-decoration:none;
+}
+
+/* Job list */
+.job-list{
+  margin-top:20px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.job-card{
+  background:#fff;
+  padding:10px;
+  border-radius:8px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  text-align:left;
+}
